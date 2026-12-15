@@ -51,9 +51,7 @@ CrystalDiskMark позволяет оценить производительно
 | RND 4KiB Q32T1 | 740,57 | 500,19 |
 | RND 4KiB Q1T1 | 64,79 | 226,59 |
 
-**Скриншот 1 — результаты CrystalDiskMark для SSD (раздел C:)**
-
-![Результаты тестирования SSD](img/01-crystaldiskmark-ssd.png)
+<img width="482" height="375" alt="image" src="https://github.com/user-attachments/assets/e2faaaec-46ec-4b2c-915b-50cde7ec17d5" />
 
 ### 2.3. Результаты тестирования HDD
 
@@ -66,9 +64,7 @@ CrystalDiskMark позволяет оценить производительно
 | RND 4KiB Q32T1 | 2,39 | 2,27 |
 | RND 4KiB Q1T1 | 0,73 | 2,06 |
 
-**Скриншот 2 — результаты CrystalDiskMark для HDD (раздел D:)**
-
-![Результаты тестирования HDD](img/02-crystaldiskmark-hdd.png)
+<img width="477" height="375" alt="image" src="https://github.com/user-attachments/assets/5a53ff8c-6e79-4109-9299-5d4446f3a5fb" />
 
 ### 2.4. Чтение данных S.M.A.R.T.
 
