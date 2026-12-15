@@ -87,9 +87,7 @@ CrystalDiskMark позволяет оценить производительно
 - Записей об ошибках в журнале SMART нет.
 - В журнале самотестирования нет выполненных тестов.
 
-**Скриншот 3 — данные S.M.A.R.T. жёсткого диска**
-
-![S.M.A.R.T. HDD](img/03-smart-hdd.png)
+<img width="1919" height="1080" alt="image" src="https://github.com/user-attachments/assets/5dc7f6f8-f3d7-4a67-987e-5d20e6643c02" />
 
 **Твердотельный накопитель ARDOR GAMING M.2 NVMe, 512 ГБ**
 
@@ -105,9 +103,7 @@ CrystalDiskMark позволяет оценить производительно
 - Записей об ошибках в журнале нет.
 - Самотестирование ранее не запускалось.
 
-**Скриншот 4 — данные S.M.A.R.T. твердотельного накопителя**
-
-![S.M.A.R.T. SSD](img/04-smart-ssd.png)
+<img width="1918" height="1080" alt="image" src="https://github.com/user-attachments/assets/3e98b3b0-111f-4fb7-b6a5-822126bf4015" />
 
 ## 3. Результаты и их анализ
 
